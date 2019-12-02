@@ -1,0 +1,1 @@
+Mẫu áo lớp màu thiên thanh đẹp được thiết kế khá đon giản với hình logo có biểu tượng Đội thiếu niên tiền phong Hồ Chí Minh ở trước ngực, sau lưng là hình ảnh chipi siêu dễ thương. Cùng xem mẫu áo tại: https://www.bici.vn/p/day-la-san-pham-mau-ban-co-the-thay-doi-6769.html
